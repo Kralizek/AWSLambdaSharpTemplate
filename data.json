@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797695136326,
+  "lastUpdated": 1798270526610,
   "repoUrl": "https://github.com/Kralizek/AWSLambdaSharpTemplate",
   "entries": {
     "Benchmarks.SqsBenchmarks": [
@@ -2893,6 +2893,58 @@
             "bytesAllocated": 13536
           }
         ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "Kralizek"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "8d78553fc7cadb5cbdc453e21c949ee6f8437d67",
+          "message": "Pin YamlDotNet to 18.1.2 and stage template projects under obj/ (#142)\n\nCo-authored-by: Claude <noreply@anthropic.com>",
+          "timestamp": "2026-12-26T07:23:07Z",
+          "url": "https://github.com/Kralizek/AWSLambdaSharpTemplate/commit/8d78553fc7cadb5cbdc453e21c949ee6f8437d67"
+        },
+        "date": 1798270526610,
+        "benches": [
+          {
+            "name": "Benchmarks.SqsBenchmarks.RawSdk(BatchSize: 10)",
+            "value": 1584.3598504384358,
+            "unit": "ns",
+            "range": "± 24.31080773159493",
+            "bytesAllocated": 1560
+          },
+          {
+            "name": "Benchmarks.SqsBenchmarks.V5Typed(BatchSize: 10)",
+            "value": 3147.59912610054,
+            "unit": "ns",
+            "range": "± 60.80165865075699",
+            "bytesAllocated": 3040
+          },
+          {
+            "name": "Benchmarks.SqsBenchmarks.V6Minimal(BatchSize: 10)",
+            "value": 2001.167106628418,
+            "unit": "ns",
+            "range": "± 33.93793620885931",
+            "bytesAllocated": 2184
+          },
+          {
+            "name": "Benchmarks.SqsBenchmarks.V6Raw(BatchSize: 10)",
+            "value": 11923.422066824776,
+            "unit": "ns",
+            "range": "± 122.44777446541292",
+            "bytesAllocated": 11936
+          },
+          {
+            "name": "Benchmarks.SqsBenchmarks.V6Typed(BatchSize: 10)",
+            "value": 13532.22792992225,
+            "unit": "ns",
+            "range": "± 101.33363463471338",
+            "bytesAllocated": 13536
+          }
+        ]
       }
     ],
     "Benchmarks.RequestBenchmarks": [
@@ -4995,6 +5047,51 @@
             "bytesAllocated": 1096
           }
         ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "Kralizek"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "8d78553fc7cadb5cbdc453e21c949ee6f8437d67",
+          "message": "Pin YamlDotNet to 18.1.2 and stage template projects under obj/ (#142)\n\nCo-authored-by: Claude <noreply@anthropic.com>",
+          "timestamp": "2026-12-26T07:23:07Z",
+          "url": "https://github.com/Kralizek/AWSLambdaSharpTemplate/commit/8d78553fc7cadb5cbdc453e21c949ee6f8437d67"
+        },
+        "date": 1798270526610,
+        "benches": [
+          {
+            "name": "Benchmarks.RequestBenchmarks.RawSdk",
+            "value": 24.750819302598636,
+            "unit": "ns",
+            "range": "± 0.4087817805708449",
+            "bytesAllocated": 128
+          },
+          {
+            "name": "Benchmarks.RequestBenchmarks.V5",
+            "value": 157.01916467348735,
+            "unit": "ns",
+            "range": "± 2.8778587256035686",
+            "bytesAllocated": 352
+          },
+          {
+            "name": "Benchmarks.RequestBenchmarks.V6Minimal",
+            "value": 419.0499684214592,
+            "unit": "ns",
+            "range": "± 8.180299307519821",
+            "bytesAllocated": 824
+          },
+          {
+            "name": "Benchmarks.RequestBenchmarks.V6",
+            "value": 716.4507157252385,
+            "unit": "ns",
+            "range": "± 6.518316228032218",
+            "bytesAllocated": 1096
+          }
+        ]
       }
     ],
     "Benchmarks.SqsReturnedFailureBenchmarks": [
@@ -7080,6 +7177,58 @@
             "bytesAllocated": 13720
           }
         ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "Kralizek"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "8d78553fc7cadb5cbdc453e21c949ee6f8437d67",
+          "message": "Pin YamlDotNet to 18.1.2 and stage template projects under obj/ (#142)\n\nCo-authored-by: Claude <noreply@anthropic.com>",
+          "timestamp": "2026-12-26T07:23:07Z",
+          "url": "https://github.com/Kralizek/AWSLambdaSharpTemplate/commit/8d78553fc7cadb5cbdc453e21c949ee6f8437d67"
+        },
+        "date": 1798270526610,
+        "benches": [
+          {
+            "name": "Benchmarks.SqsReturnedFailureBenchmarks.RawSdkReturnedFailure(FailurePercent: 10)",
+            "value": 2015.2546025594077,
+            "unit": "ns",
+            "range": "± 25.73995738474375",
+            "bytesAllocated": 1720
+          },
+          {
+            "name": "Benchmarks.SqsReturnedFailureBenchmarks.V5RequestResponseReturnedFailure(FailurePercent: 10)",
+            "value": 2237.2265861511232,
+            "unit": "ns",
+            "range": "± 23.86695777068679",
+            "bytesAllocated": 1944
+          },
+          {
+            "name": "Benchmarks.SqsReturnedFailureBenchmarks.V6MinimalReturnedFailure(FailurePercent: 10)",
+            "value": 2473.291256459554,
+            "unit": "ns",
+            "range": "± 24.592586360268395",
+            "bytesAllocated": 2416
+          },
+          {
+            "name": "Benchmarks.SqsReturnedFailureBenchmarks.V6RawReturnedFailure(FailurePercent: 10)",
+            "value": 12474.364312744141,
+            "unit": "ns",
+            "range": "± 144.16145183169922",
+            "bytesAllocated": 12120
+          },
+          {
+            "name": "Benchmarks.SqsReturnedFailureBenchmarks.V6TypedReturnedFailure(FailurePercent: 10)",
+            "value": 14692.382759602864,
+            "unit": "ns",
+            "range": "± 175.49222877106658",
+            "bytesAllocated": 13720
+          }
+        ]
       }
     ],
     "Benchmarks.NestedSqsSnsS3Benchmarks": [
@@ -8878,6 +9027,51 @@
             "bytesAllocated": 7240
           }
         ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "Kralizek"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "8d78553fc7cadb5cbdc453e21c949ee6f8437d67",
+          "message": "Pin YamlDotNet to 18.1.2 and stage template projects under obj/ (#142)\n\nCo-authored-by: Claude <noreply@anthropic.com>",
+          "timestamp": "2026-12-26T07:23:07Z",
+          "url": "https://github.com/Kralizek/AWSLambdaSharpTemplate/commit/8d78553fc7cadb5cbdc453e21c949ee6f8437d67"
+        },
+        "date": 1798270526610,
+        "benches": [
+          {
+            "name": "Benchmarks.NestedSqsSnsS3Benchmarks.RawSdk(BatchSize: 1)",
+            "value": 4086.4047968937803,
+            "unit": "ns",
+            "range": "± 44.143512555907854",
+            "bytesAllocated": 4168
+          },
+          {
+            "name": "Benchmarks.NestedSqsSnsS3Benchmarks.V5(BatchSize: 1)",
+            "value": 4603.128574625651,
+            "unit": "ns",
+            "range": "± 45.002550933438975",
+            "bytesAllocated": 4280
+          },
+          {
+            "name": "Benchmarks.NestedSqsSnsS3Benchmarks.V6Minimal(BatchSize: 1)",
+            "value": 5005.449698384603,
+            "unit": "ns",
+            "range": "± 62.61473823155677",
+            "bytesAllocated": 4864
+          },
+          {
+            "name": "Benchmarks.NestedSqsSnsS3Benchmarks.V6(BatchSize: 1)",
+            "value": 8190.707793172201,
+            "unit": "ns",
+            "range": "± 152.17984820912926",
+            "bytesAllocated": 7240
+          }
+        ]
       }
     ],
     "Benchmarks.NestedAsyncSqsSnsS3Benchmarks": [
@@ -10673,6 +10867,51 @@
             "value": 12689.429260253906,
             "unit": "ns",
             "range": "± 331.420073425487",
+            "bytesAllocated": 8072
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "Kralizek"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "8d78553fc7cadb5cbdc453e21c949ee6f8437d67",
+          "message": "Pin YamlDotNet to 18.1.2 and stage template projects under obj/ (#142)\n\nCo-authored-by: Claude <noreply@anthropic.com>",
+          "timestamp": "2026-12-26T07:23:07Z",
+          "url": "https://github.com/Kralizek/AWSLambdaSharpTemplate/commit/8d78553fc7cadb5cbdc453e21c949ee6f8437d67"
+        },
+        "date": 1798270526610,
+        "benches": [
+          {
+            "name": "Benchmarks.NestedAsyncSqsSnsS3Benchmarks.RawSdkAsync(BatchSize: 1)",
+            "value": 6831.639819946289,
+            "unit": "ns",
+            "range": "± 797.6245369288106",
+            "bytesAllocated": 4360
+          },
+          {
+            "name": "Benchmarks.NestedAsyncSqsSnsS3Benchmarks.V5Async(BatchSize: 1)",
+            "value": 8232.192560995778,
+            "unit": "ns",
+            "range": "± 232.85598396931027",
+            "bytesAllocated": 4824
+          },
+          {
+            "name": "Benchmarks.NestedAsyncSqsSnsS3Benchmarks.V6MinimalAsync(BatchSize: 1)",
+            "value": 8558.229595681896,
+            "unit": "ns",
+            "range": "± 329.1130014722069",
+            "bytesAllocated": 5144
+          },
+          {
+            "name": "Benchmarks.NestedAsyncSqsSnsS3Benchmarks.V6Async(BatchSize: 1)",
+            "value": 12083.232551052146,
+            "unit": "ns",
+            "range": "± 595.312994893713",
             "bytesAllocated": 8072
           }
         ]
@@ -12761,6 +13000,58 @@
             "bytesAllocated": 16960
           }
         ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "Kralizek"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "8d78553fc7cadb5cbdc453e21c949ee6f8437d67",
+          "message": "Pin YamlDotNet to 18.1.2 and stage template projects under obj/ (#142)\n\nCo-authored-by: Claude <noreply@anthropic.com>",
+          "timestamp": "2026-12-26T07:23:07Z",
+          "url": "https://github.com/Kralizek/AWSLambdaSharpTemplate/commit/8d78553fc7cadb5cbdc453e21c949ee6f8437d67"
+        },
+        "date": 1798270526610,
+        "benches": [
+          {
+            "name": "Benchmarks.SqsExceptionFailureBenchmarks.RawSdkExceptionFailure(FailurePercent: 10)",
+            "value": 3937.0260213216147,
+            "unit": "ns",
+            "range": "± 50.49305305317787",
+            "bytesAllocated": 1976
+          },
+          {
+            "name": "Benchmarks.SqsExceptionFailureBenchmarks.V5RequestResponseExceptionFailure(FailurePercent: 10)",
+            "value": 4769.07471331428,
+            "unit": "ns",
+            "range": "± 91.60207420759001",
+            "bytesAllocated": 2360
+          },
+          {
+            "name": "Benchmarks.SqsExceptionFailureBenchmarks.V6MinimalExceptionFailure(FailurePercent: 10)",
+            "value": 4551.6584723336355,
+            "unit": "ns",
+            "range": "± 58.462762709778744",
+            "bytesAllocated": 2672
+          },
+          {
+            "name": "Benchmarks.SqsExceptionFailureBenchmarks.V6RawExceptionFailure(FailurePercent: 10)",
+            "value": 23858.83479207357,
+            "unit": "ns",
+            "range": "± 378.0745858964039",
+            "bytesAllocated": 14728
+          },
+          {
+            "name": "Benchmarks.SqsExceptionFailureBenchmarks.V6TypedExceptionFailure(FailurePercent: 10)",
+            "value": 28874.441475423177,
+            "unit": "ns",
+            "range": "± 448.1956727662713",
+            "bytesAllocated": 16960
+          }
+        ]
       }
     ],
     "Benchmarks.AsyncSqsBenchmarks": [
@@ -14844,6 +15135,58 @@
             "unit": "ns",
             "range": "± 636.3421131629897",
             "bytesAllocated": 17266
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "Kralizek"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "8d78553fc7cadb5cbdc453e21c949ee6f8437d67",
+          "message": "Pin YamlDotNet to 18.1.2 and stage template projects under obj/ (#142)\n\nCo-authored-by: Claude <noreply@anthropic.com>",
+          "timestamp": "2026-12-26T07:23:07Z",
+          "url": "https://github.com/Kralizek/AWSLambdaSharpTemplate/commit/8d78553fc7cadb5cbdc453e21c949ee6f8437d67"
+        },
+        "date": 1798270526610,
+        "benches": [
+          {
+            "name": "Benchmarks.AsyncSqsBenchmarks.RawSdkAsync(BatchSize: 10)",
+            "value": 6755.167202758789,
+            "unit": "ns",
+            "range": "± 536.046908579645",
+            "bytesAllocated": 1728
+          },
+          {
+            "name": "Benchmarks.AsyncSqsBenchmarks.V5TypedAsync(BatchSize: 10)",
+            "value": 13671.347572631836,
+            "unit": "ns",
+            "range": "± 862.274866572901",
+            "bytesAllocated": 4488
+          },
+          {
+            "name": "Benchmarks.AsyncSqsBenchmarks.V6MinimalAsync(BatchSize: 10)",
+            "value": 7939.362332944517,
+            "unit": "ns",
+            "range": "± 334.1833087257344",
+            "bytesAllocated": 2456
+          },
+          {
+            "name": "Benchmarks.AsyncSqsBenchmarks.V6RawAsync(BatchSize: 10)",
+            "value": 32943.45447184245,
+            "unit": "ns",
+            "range": "± 580.8181443877697",
+            "bytesAllocated": 14869
+          },
+          {
+            "name": "Benchmarks.AsyncSqsBenchmarks.V6TypedAsync(BatchSize: 10)",
+            "value": 37407.46545769187,
+            "unit": "ns",
+            "range": "± 761.5738732389248",
+            "bytesAllocated": 17264
           }
         ]
       }
