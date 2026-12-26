@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798270526610,
+  "lastUpdated": 1798271239671,
   "repoUrl": "https://github.com/Kralizek/AWSLambdaSharpTemplate",
   "entries": {
     "Benchmarks.SqsBenchmarks": [
@@ -2945,6 +2945,58 @@
             "bytesAllocated": 13536
           }
         ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "8da0f66e18670aa4de4a35e7f9ee3c2b1a721887",
+          "message": "Bump AWSSDK.Extensions.NETCore.Setup and 2 others (#141)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-26T07:31:55Z",
+          "url": "https://github.com/Kralizek/AWSLambdaSharpTemplate/commit/8da0f66e18670aa4de4a35e7f9ee3c2b1a721887"
+        },
+        "date": 1798271239671,
+        "benches": [
+          {
+            "name": "Benchmarks.SqsBenchmarks.RawSdk(BatchSize: 10)",
+            "value": 1473.6862881524223,
+            "unit": "ns",
+            "range": "± 9.764807856077717",
+            "bytesAllocated": 1560
+          },
+          {
+            "name": "Benchmarks.SqsBenchmarks.V5Typed(BatchSize: 10)",
+            "value": 3005.6660047677847,
+            "unit": "ns",
+            "range": "± 7.974424168105869",
+            "bytesAllocated": 3040
+          },
+          {
+            "name": "Benchmarks.SqsBenchmarks.V6Minimal(BatchSize: 10)",
+            "value": 1832.7792358398438,
+            "unit": "ns",
+            "range": "± 8.850854632490687",
+            "bytesAllocated": 2184
+          },
+          {
+            "name": "Benchmarks.SqsBenchmarks.V6Raw(BatchSize: 10)",
+            "value": 10748.09292195638,
+            "unit": "ns",
+            "range": "± 33.596991666550345",
+            "bytesAllocated": 11936
+          },
+          {
+            "name": "Benchmarks.SqsBenchmarks.V6Typed(BatchSize: 10)",
+            "value": 12966.651593889508,
+            "unit": "ns",
+            "range": "± 70.08935158470666",
+            "bytesAllocated": 13536
+          }
+        ]
       }
     ],
     "Benchmarks.RequestBenchmarks": [
@@ -5092,6 +5144,51 @@
             "bytesAllocated": 1096
           }
         ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "8da0f66e18670aa4de4a35e7f9ee3c2b1a721887",
+          "message": "Bump AWSSDK.Extensions.NETCore.Setup and 2 others (#141)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-26T07:31:55Z",
+          "url": "https://github.com/Kralizek/AWSLambdaSharpTemplate/commit/8da0f66e18670aa4de4a35e7f9ee3c2b1a721887"
+        },
+        "date": 1798271239671,
+        "benches": [
+          {
+            "name": "Benchmarks.RequestBenchmarks.RawSdk",
+            "value": 23.603862257940428,
+            "unit": "ns",
+            "range": "± 0.30344932933681695",
+            "bytesAllocated": 128
+          },
+          {
+            "name": "Benchmarks.RequestBenchmarks.V5",
+            "value": 148.4484521792485,
+            "unit": "ns",
+            "range": "± 0.4561878474102165",
+            "bytesAllocated": 352
+          },
+          {
+            "name": "Benchmarks.RequestBenchmarks.V6Minimal",
+            "value": 383.4858658313751,
+            "unit": "ns",
+            "range": "± 1.9698887447892617",
+            "bytesAllocated": 824
+          },
+          {
+            "name": "Benchmarks.RequestBenchmarks.V6",
+            "value": 668.0506298201425,
+            "unit": "ns",
+            "range": "± 3.089595524842422",
+            "bytesAllocated": 1096
+          }
+        ]
       }
     ],
     "Benchmarks.SqsReturnedFailureBenchmarks": [
@@ -7229,6 +7326,58 @@
             "bytesAllocated": 13720
           }
         ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "8da0f66e18670aa4de4a35e7f9ee3c2b1a721887",
+          "message": "Bump AWSSDK.Extensions.NETCore.Setup and 2 others (#141)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-26T07:31:55Z",
+          "url": "https://github.com/Kralizek/AWSLambdaSharpTemplate/commit/8da0f66e18670aa4de4a35e7f9ee3c2b1a721887"
+        },
+        "date": 1798271239671,
+        "benches": [
+          {
+            "name": "Benchmarks.SqsReturnedFailureBenchmarks.RawSdkReturnedFailure(FailurePercent: 10)",
+            "value": 1793.5798997145432,
+            "unit": "ns",
+            "range": "± 8.011525128660452",
+            "bytesAllocated": 1720
+          },
+          {
+            "name": "Benchmarks.SqsReturnedFailureBenchmarks.V5RequestResponseReturnedFailure(FailurePercent: 10)",
+            "value": 1985.5189146314349,
+            "unit": "ns",
+            "range": "± 4.094379712552812",
+            "bytesAllocated": 1944
+          },
+          {
+            "name": "Benchmarks.SqsReturnedFailureBenchmarks.V6MinimalReturnedFailure(FailurePercent: 10)",
+            "value": 2281.2054328918457,
+            "unit": "ns",
+            "range": "± 21.725662551627664",
+            "bytesAllocated": 2416
+          },
+          {
+            "name": "Benchmarks.SqsReturnedFailureBenchmarks.V6RawReturnedFailure(FailurePercent: 10)",
+            "value": 11142.03694152832,
+            "unit": "ns",
+            "range": "± 114.82466415983673",
+            "bytesAllocated": 12120
+          },
+          {
+            "name": "Benchmarks.SqsReturnedFailureBenchmarks.V6TypedReturnedFailure(FailurePercent: 10)",
+            "value": 13786.66513264974,
+            "unit": "ns",
+            "range": "± 105.39557336382038",
+            "bytesAllocated": 13720
+          }
+        ]
       }
     ],
     "Benchmarks.NestedSqsSnsS3Benchmarks": [
@@ -9069,6 +9218,51 @@
             "value": 8190.707793172201,
             "unit": "ns",
             "range": "± 152.17984820912926",
+            "bytesAllocated": 7240
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "8da0f66e18670aa4de4a35e7f9ee3c2b1a721887",
+          "message": "Bump AWSSDK.Extensions.NETCore.Setup and 2 others (#141)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-26T07:31:55Z",
+          "url": "https://github.com/Kralizek/AWSLambdaSharpTemplate/commit/8da0f66e18670aa4de4a35e7f9ee3c2b1a721887"
+        },
+        "date": 1798271239671,
+        "benches": [
+          {
+            "name": "Benchmarks.NestedSqsSnsS3Benchmarks.RawSdk(BatchSize: 1)",
+            "value": 3889.643105570475,
+            "unit": "ns",
+            "range": "± 50.511939981512825",
+            "bytesAllocated": 4168
+          },
+          {
+            "name": "Benchmarks.NestedSqsSnsS3Benchmarks.V5(BatchSize: 1)",
+            "value": 4265.273050580706,
+            "unit": "ns",
+            "range": "± 24.513636580599513",
+            "bytesAllocated": 4280
+          },
+          {
+            "name": "Benchmarks.NestedSqsSnsS3Benchmarks.V6Minimal(BatchSize: 1)",
+            "value": 4486.658064161028,
+            "unit": "ns",
+            "range": "± 31.480132737013044",
+            "bytesAllocated": 4864
+          },
+          {
+            "name": "Benchmarks.NestedSqsSnsS3Benchmarks.V6(BatchSize: 1)",
+            "value": 7171.424111502512,
+            "unit": "ns",
+            "range": "± 73.6031768404082",
             "bytesAllocated": 7240
           }
         ]
@@ -10913,6 +11107,51 @@
             "unit": "ns",
             "range": "± 595.312994893713",
             "bytesAllocated": 8072
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "8da0f66e18670aa4de4a35e7f9ee3c2b1a721887",
+          "message": "Bump AWSSDK.Extensions.NETCore.Setup and 2 others (#141)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-26T07:31:55Z",
+          "url": "https://github.com/Kralizek/AWSLambdaSharpTemplate/commit/8da0f66e18670aa4de4a35e7f9ee3c2b1a721887"
+        },
+        "date": 1798271239671,
+        "benches": [
+          {
+            "name": "Benchmarks.NestedAsyncSqsSnsS3Benchmarks.RawSdkAsync(BatchSize: 1)",
+            "value": 7004.350230497473,
+            "unit": "ns",
+            "range": "± 141.7499404058065",
+            "bytesAllocated": 4360
+          },
+          {
+            "name": "Benchmarks.NestedAsyncSqsSnsS3Benchmarks.V5Async(BatchSize: 1)",
+            "value": 7780.763264973958,
+            "unit": "ns",
+            "range": "± 110.57782886537221",
+            "bytesAllocated": 4824
+          },
+          {
+            "name": "Benchmarks.NestedAsyncSqsSnsS3Benchmarks.V6MinimalAsync(BatchSize: 1)",
+            "value": 7973.09330444336,
+            "unit": "ns",
+            "range": "± 108.47285889903347",
+            "bytesAllocated": 5144
+          },
+          {
+            "name": "Benchmarks.NestedAsyncSqsSnsS3Benchmarks.V6Async(BatchSize: 1)",
+            "value": 11605.64920460094,
+            "unit": "ns",
+            "range": "± 283.74724877047134",
+            "bytesAllocated": 8071
           }
         ]
       }
@@ -13052,6 +13291,58 @@
             "bytesAllocated": 16960
           }
         ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "8da0f66e18670aa4de4a35e7f9ee3c2b1a721887",
+          "message": "Bump AWSSDK.Extensions.NETCore.Setup and 2 others (#141)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-26T07:31:55Z",
+          "url": "https://github.com/Kralizek/AWSLambdaSharpTemplate/commit/8da0f66e18670aa4de4a35e7f9ee3c2b1a721887"
+        },
+        "date": 1798271239671,
+        "benches": [
+          {
+            "name": "Benchmarks.SqsExceptionFailureBenchmarks.RawSdkExceptionFailure(FailurePercent: 10)",
+            "value": 3648.3847310384112,
+            "unit": "ns",
+            "range": "± 12.932610740294542",
+            "bytesAllocated": 1976
+          },
+          {
+            "name": "Benchmarks.SqsExceptionFailureBenchmarks.V5RequestResponseExceptionFailure(FailurePercent: 10)",
+            "value": 4422.671184833233,
+            "unit": "ns",
+            "range": "± 7.505612659101957",
+            "bytesAllocated": 2360
+          },
+          {
+            "name": "Benchmarks.SqsExceptionFailureBenchmarks.V6MinimalExceptionFailure(FailurePercent: 10)",
+            "value": 4381.304326570951,
+            "unit": "ns",
+            "range": "± 6.496476216423463",
+            "bytesAllocated": 2672
+          },
+          {
+            "name": "Benchmarks.SqsExceptionFailureBenchmarks.V6RawExceptionFailure(FailurePercent: 10)",
+            "value": 21581.37502230131,
+            "unit": "ns",
+            "range": "± 47.8529542459767",
+            "bytesAllocated": 14728
+          },
+          {
+            "name": "Benchmarks.SqsExceptionFailureBenchmarks.V6TypedExceptionFailure(FailurePercent: 10)",
+            "value": 25819.764713541666,
+            "unit": "ns",
+            "range": "± 109.6058104862422",
+            "bytesAllocated": 16960
+          }
+        ]
       }
     ],
     "Benchmarks.AsyncSqsBenchmarks": [
@@ -15187,6 +15478,58 @@
             "unit": "ns",
             "range": "± 761.5738732389248",
             "bytesAllocated": 17264
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "8da0f66e18670aa4de4a35e7f9ee3c2b1a721887",
+          "message": "Bump AWSSDK.Extensions.NETCore.Setup and 2 others (#141)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-26T07:31:55Z",
+          "url": "https://github.com/Kralizek/AWSLambdaSharpTemplate/commit/8da0f66e18670aa4de4a35e7f9ee3c2b1a721887"
+        },
+        "date": 1798271239671,
+        "benches": [
+          {
+            "name": "Benchmarks.AsyncSqsBenchmarks.RawSdkAsync(BatchSize: 10)",
+            "value": 6647.419147644043,
+            "unit": "ns",
+            "range": "± 509.1577748351074",
+            "bytesAllocated": 1728
+          },
+          {
+            "name": "Benchmarks.AsyncSqsBenchmarks.V5TypedAsync(BatchSize: 10)",
+            "value": 12543.216217041016,
+            "unit": "ns",
+            "range": "± 618.8889035543381",
+            "bytesAllocated": 4488
+          },
+          {
+            "name": "Benchmarks.AsyncSqsBenchmarks.V6MinimalAsync(BatchSize: 10)",
+            "value": 7053.572520840553,
+            "unit": "ns",
+            "range": "± 318.55546983317106",
+            "bytesAllocated": 2456
+          },
+          {
+            "name": "Benchmarks.AsyncSqsBenchmarks.V6RawAsync(BatchSize: 10)",
+            "value": 31025.581319173176,
+            "unit": "ns",
+            "range": "± 432.2668885823229",
+            "bytesAllocated": 14864
+          },
+          {
+            "name": "Benchmarks.AsyncSqsBenchmarks.V6TypedAsync(BatchSize: 10)",
+            "value": 34969.745345052084,
+            "unit": "ns",
+            "range": "± 283.05989574286804",
+            "bytesAllocated": 17273
           }
         ]
       }
