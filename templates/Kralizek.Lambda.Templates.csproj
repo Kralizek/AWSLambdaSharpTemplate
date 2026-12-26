@@ -12,7 +12,8 @@
     <IncludeSymbols>false</IncludeSymbols>
     <SuppressDependenciesWhenPacking>true</SuppressDependenciesWhenPacking>
     <EnableDefaultItems>false</EnableDefaultItems>
-    <TemplateStagingDirectory>$(IntermediateOutputPath)template-content</TemplateStagingDirectory>
+    <!-- IntermediateOutputPath is not set yet when this file is evaluated; BaseIntermediateOutputPath (obj/) is. -->
+    <TemplateStagingDirectory>$(BaseIntermediateOutputPath)template-content</TemplateStagingDirectory>
   </PropertyGroup>
 
   <ItemGroup>
